@@ -1,0 +1,18 @@
+export { isSupabaseConfigured, fastApiBaseUrl, STORAGE_BUCKET } from './config';
+export { authService } from './authService';
+export { profileService } from './profileService';
+export { organizationService } from './organizationService';
+export { platformAdminService } from './platformAdminService';
+export { storageService } from './storageService';
+export { menuService } from './menuService';
+export { attendanceOrdersService } from './attendanceOrdersService';
+export { demandPredictionService } from './demandPredictionService';
+export { foodPreparationService } from './foodPreparationService';
+export { wasteManagementService } from './wasteManagementService';
+export { safetyVerificationService } from './safetyVerificationService';
+export { surplusRedistributionService } from './surplusRedistributionService';
+export { deliveryTrackingService } from './deliveryTrackingService';
+export { inventoryService } from './inventoryService';
+export { foodMonitoringService } from './foodMonitoringService';
+export { recipientManagementService } from './recipientManagementService';
+export { FUTURE_API_ENDPOINTS, isFutureBackendConnected } from './apiContract';
